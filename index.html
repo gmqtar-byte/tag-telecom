@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تاج للاتصالات - عالم من التطور والخدمات الرقمية</title>
+    
+    <!-- 🔍 أكواد الدمج للأرشفة والظهور على محرك بحث جوجل (SEO) -->
+    <meta name="description" content="مركز تاج للاتصالات - صيانة جوالات احترافية عتاد وسوفتوير، شحن شدات ببجي ومجوهرات فري فاير، تحويل رصيد سيريتل وإم تي إن بأفضل الأسعار.">
+    <meta name="keywords" content="تاج للاتصالات, صيانة جوالات, شحن شدات ببجي, مجوهرات فري فاير, سيريتل, MTN, رصيد, سوريا">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="تاج للاتصالات">
+
+    <!-- تضمين مكتبة Tailwind CSS للتصميم العصري -->
+    <script src="https://tailwindcss.com"></script>
+    <!-- تضمين أيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <!-- تخصيص الحركات والألوان المتطورة للمحل -->
+    <style>
+        @import url('https://googleapis.com');
+        body { font-family: 'Tajawal', sans-serif; background-color: #0b0f19; color: #f3f4f6; }
+        .glass { background: rgba(17, 24, 39, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .neon-glow { box-shadow: 0 0 20px rgba(212, 175, 55, 0.2); }
+        .neon-text { color: #d4af37; text-shadow: 0 0 10px rgba(212, 175, 55, 0.4); }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- 1. شريط التنقل العلوي (Navbar) -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glass px-6 py-4 flex justify-between items-center">
+        <div class="flex items-center space-x-3 space-x-reverse">
+            <i class="fa-solid fa-crown text-3xl neon-text"></i>
+            <span class="text-2xl font-black tracking-wide bg-gradient-to-r from-yellow-400 to-amber-200 bg-clip-text text-transparent">تاج للاتصالات</span>
+        </div>
+        <ul class="hidden md:flex space-x-8 space-x-reverse text-sm font-bold">
+            <li><a href="#hero" class="hover:text-yellow-400 transition">الرئيسية</a></li>
+            <li><a href="#shop" class="hover:text-yellow-400 transition">المتجر</a></li>
+            <li><a href="#gaming" class="hover:text-yellow-400 transition">شحن ألعاب</a></li>
+            <li><a href="#telecom" class="hover:text-yellow-400 transition">خدمات الرصيد</a></li>
+            <li><a href="#maintenance" class="hover:text-yellow-400 transition">الصيانة</a></li>
+        </ul>
+        <div class="flex items-center space-x-4 space-x-reverse">
+            <button onclick="toggleModal('login-modal')" class="bg-gradient-to-l from-yellow-500 to-amber-600 hover:from-yellow-400 hover:to-amber-500 text-slate-950 font-bold px-5 py-2 rounded-full text-sm shadow-lg transition">
+                <i class="fa-solid fa-user-lock ml-2"></i>تسجيل الدخول
+            </button>
+        </div>
+    </nav>
+
+    <!-- 2. قسم الواجهة الترحيبية الاحترافية (Hero Section) -->
+    <section id="hero" class="pt-32 pb-20 px-6 max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between min-h-screen">
+        <div class="md:w-1/2 space-y-6 text-center md:text-right">
+            <span class="bg-yellow-500/10 text-yellow-400 text-xs font-bold px-4 py-1.5 rounded-full border border-yellow-500/20">🔥 متطور، سريع، وموثوق</span>
+            <h1 class="text-4xl md:text-6xl font-black leading-tight text-white">وجهتك الأولى لعالم <br><span class="neon-text">الهواتف والخدمات الرقمية</span></h1>
+            <p class="text-gray-400 text-base md:text-lg max-w-xl">في مركز تاج للاتصالات، نجمع بين مهارات الصيانة البرمجية والعتادية الاحترافية، وخدمات الشحن الفوري للألعاب والرصيد، بأعلى معايير الأمان والتطور.</p>
+            <div class="flex flex-wrap gap-4 justify-center md:justify-start pt-4">
+                <a href="#shop" class="bg-yellow-500 text-slate-950 font-bold px-8 py-3.5 rounded-xl hover:bg-yellow-400 shadow-xl transition">تصفح العروض الآن</a>
+                <a href="#maintenance" class="border border-gray-600 hover:border-yellow-400 px-8 py-3.5 rounded-xl font-bold transition">طلب صيانة جهاز</a>
+            </div>
+        </div>
+        <div class="md:w-1/2 mt-12 md:mt-0 flex justify-center relative">
+            <div class="absolute w-72 h-72 bg-yellow-500/10 rounded-full filter blur-3xl -z-10 animate-pulse"></div>
+            <img src="https://unsplash.com" alt="أحدث الجوالات" class="rounded-3xl shadow-2xl border border-gray-800 w-80 md:w-96 object-cover neon-glow transform hover:scale-105 transition duration-500">
+        </div>
+    </section>
+
+    <!-- 3. المتجر الإلكتروني (جوالات وإكسسوارات) -->
+    <section id="shop" class="py-20 px-6 max-w-7xl mx-auto border-t border-gray-900">
+        <div class="text-center space-y-2 mb-12">
+            <h2 class="text-3xl font-black text-white">المتجر وعروض الجوالات</h2>
+            <p class="text-gray-400">أحدث الأجهزة الأصلية والإكسسوارات الفاخرة بأسعار منافسة</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="shop-products-list">
+            <!-- المنتجات تتولد تلقائياً -->
+        </div>
+    </section>
+
+    <!-- 4. متجر ألعاب رقمية (شدات ببجي ومجوهرات) -->
+    <section id="gaming" class="py-20 px-6 max-w-7xl mx-auto border-t border-gray-900 bg-gradient-to-b from-transparent to-purple-950/20 rounded-3xl">
+        <div class="text-center space-y-2 mb-12">
+            <h2 class="text-3xl font-black text-white"><i class="fa-solid fa-gamepad ml-3 text-purple-500"></i>شحن الألعاب والمجوهرات فورياً</h2>
+            <p class="text-gray-400">اشحن حسابك بالـ ID بسرعة وأمان وثقة تامة</p>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div class="glass p-6 rounded-2xl border-purple-500/20 hover:border-purple-500/50 transition duration-300">
+                <div class="flex items-center space-x-4 space-x-reverse mb-6">
+                    <div class="w-14 h-14 bg-amber-500/10 rounded-xl flex items-center justify-center border border-amber-500/30 text-amber-500 text-2xl"><i class="fa-solid fa-gun"></i></div>
+                    <div>
+                        <h3 class="text-xl font-bold text-white">شدات ببجي موبايل (PUBG UC)</h3>
+                        <p class="text-xs text-gray-400">اختر الباقة المطلوبة للشحن الفوري بالـ ID</p>
+                    </div>
+                </div>
+                <div class="space-y-3" id="pubg-packages-list"></div>
+            </div>
+            <div class="glass p-6 rounded-2xl border-cyan-500/20 hover:border-cyan-500/50 transition duration-300">
+                <div class="flex items-center space-x-4 space-x-reverse mb-6">
+                    <div class="w-14 h-14 bg-cyan-500/10 rounded-xl flex items-center justify-center border border-cyan-500/30 text-cyan-500 text-2xl"><i class="fa-solid fa-gem"></i></div>
+                    <div>
+                        <h3 class="text-xl font-bold text-white">مجوهرات فري فاير (Free Fire Diamonds)</h3>
+                        <p class="text-xs text-gray-400">شحن فوري ومباشر إلى حسابك اللاعب</p>
+                    </div>
+                </div>
+                <div class="space-y-3" id="freefire-packages-list"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. خدمات الاتصالات (رصيد وباقات) -->
+    <section id="telecom" class="py-20 px-6 max-w-7xl mx-auto border-t border-gray-900">
+        <div class="text-center space-y-2 mb-12">
+            <h2 class="text-3xl font-black text-white"><i class="fa-solid fa-bolt ml-3 text-yellow-500"></i>خدمات الرصيد والخطوط الفورية</h2>
+            <p class="text-gray-400">تحويل رصيد إلكتروني، تفعيل باقات إنترنت ودقائق فورية</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+            <div class="bg-gradient-to-br from-red-950/40 to-slate-900 p-6 rounded-2xl border border-red-500/20 space-y-4">
+                <div class="text-red-500 text-3xl font-black text-center border-b border-red-500/10 pb-3">Syriatel</div>
+                <div class="space-y-3" id="syriatel-offers-list"></div>
+            </div>
+            <div class="bg-gradient-to-br from-yellow-950/40 to-slate-900 p-6 rounded-2xl border border-yellow-500/20 space-y-4">
+                <div class="text-yellow-400 text-3xl font-black text-center border-b border-yellow-500/10 pb-3">MTN</div>
+                <div class="space-y-3" id="mtn-offers-list"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. قسم صيانة الجوالات الاحترافية -->
+    <section id="maintenance" class="py-20 px-6 max-w-7xl mx-auto border-t border-gray-900 bg-slate-900/50 rounded-3xl">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <h2 class="text-3xl font-black text-white">قسم صيانة الجوالات الاحترافية <br><span class="text-yellow-400">برمجة وعتاد (Hardware & Software)</span></h2>
+                <p class="text-gray-400 leading-relaxed">نعالج أعطال الشاشات، البطاريات، الأي سيهات، بالإضافة للسوفتوير المتطور والحلول البرمجية الفعالة لأحدث الأجهزة بواسطة خبراء متخصصين وبأعلى معايير الأمان.</p>
+                <ul class="space-y-3 text-sm text-gray-300">
+                    <li><i class="fa-solid fa-circle-check text-yellow-400 ml-2"></i> صيانة شاشات وأعطال الباور والشبكات عتادياً بالكامل.</li>
+                    <li><i class="fa-solid fa-circle-check text-yellow-400 ml-2"></i> سوفتوير متطور، فلاشات رسمية وتحديثات أنظمة آمنة.</li>
+                    <li><i class="fa-solid fa-circle-check text-yellow-400 ml-2"></i> فحص دقيق للأجهزة بأحدث معدات القياس الرقمية.</li>
+                </ul>
+            </div>
+            <div class="glass p-8 rounded-2xl space-y-4">
+                <h3 class="text-xl font-bold text-white mb-2">استعلم عن تكلفة صيانة جهازك</h3>
+                <div>
+                                                              
